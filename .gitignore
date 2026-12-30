@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.pglite/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+AGENTS.md
+CLAUDE.md
